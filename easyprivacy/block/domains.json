@@ -22072,6 +22072,7 @@
                 "ocmxbu.hanatour.com",
                 "ocpgll.bannerbuzz.ca",
                 "ocpi.americanexpress.ca",
+                "ocs.ameriprise.com",
                 "ocs.hagerty.com",
                 "ocular.hotukdeals.com",
                 "ocular.pepperdeals.com",
@@ -35393,6 +35394,7 @@
                 "u.strike.bz",
                 "u0crsrah75fy.camberlion.com",
                 "u1sdata.webullfintech.com",
+                "u44.pnc.com",
                 "u46.pnc.com",
                 "u47.pnc.com",
                 "u652.myplainview.com",
@@ -38503,7 +38505,6 @@
             "initiatorDomains": [
                 "53.com",
                 "ameriprise.com",
-                "beachbody.com",
                 "chick-fil-a.com",
                 "citi.com",
                 "ebay.at",
@@ -38539,8 +38540,7 @@
                 "td.com",
                 "tiaa.org",
                 "vedacheck.com",
-                "wepay.com",
-                "whatleaks.com"
+                "wepay.com"
             ],
             "requestDomains": [
                 "127.0.0.1"
