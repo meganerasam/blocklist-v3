@@ -10827,6 +10827,9 @@
     "freegames.org": [
         "#gla"
     ],
+    "freeicons.io": [
+        ".ad-div"
+    ],
     "freeiplookup.com": [
         "#offers",
         ".advertise"
@@ -10976,6 +10979,9 @@
     "ftw.usatoday.com": [
         "#ad--home-well-wrapper",
         ".gdcg-oplist"
+    ],
+    "fuck-claude.vercel.app": [
+        ".sponsors"
     ],
     "fudzilla.com": [
         "#relatedarticleflyoutbx2"
@@ -28747,6 +28753,9 @@
     "thecydia.com": [
         ".gizmo-jtop"
     ],
+    "thedaddy.li": [
+        ".site-ad"
+    ],
     "thedailybeast.com": [
         "#ad--pre-comments",
         "#header-ad__wrapper",
@@ -32065,6 +32074,10 @@
     "vipcars.com": [
         "#scroll_top"
     ],
+    "vipotv.com": [
+        "#hide_vip:has(> .amazon-disclosure)",
+        "#hide_vip:has(> a[href^=\"https://amzn.to/\"])"
+    ],
     "virginislandsdailynews.com": [
         ".overlay"
     ],
@@ -34552,6 +34565,9 @@
     ],
     "zehrs.ca": [
         ".block-wrapper:has(.element-header__sponsoredLabel)"
+    ],
+    "zemail.me": [
+        "div[wire\\:name=\"ad-banner\"]"
     ],
     "zenradio.com": [
         ".sidewall-ad-component"

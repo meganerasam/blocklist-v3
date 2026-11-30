@@ -13831,6 +13831,10 @@
             "type": "block"
         },
         "condition": {
+            "resourceTypes": [
+                "image",
+                "sub_frame"
+            ],
             "urlFilter": "-120x600-"
         }
     },
