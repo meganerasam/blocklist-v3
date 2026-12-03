@@ -1253,6 +1253,9 @@
     "ans.org": [
         ".ad"
     ],
+    "ansembed.net": [
+        "[id^=\"uix_\"]"
+    ],
     "antiguanewsroom.com": [
         ".td-ss-main-sidebar",
         "div[id^=\"antig-\"]"
@@ -17182,6 +17185,9 @@
         "div[class=\"relative flex max-md:order-3\"]:has(a[href=\"/advertise\"])",
         "div[class=\"relative flex\"]:has(a[href=\"/advertise\"])"
     ],
+    "openapk.net": [
+        ".oa-ad"
+    ],
     "openguessr.com": [
         ".bottomFooterAds"
     ],
@@ -26359,6 +26365,9 @@
     "vpforums.org": [
         "#master1",
         "td[align=\"center\"][style=\"padding: 0px;\"]"
+    ],
+    "vpnjantit.com": [
+        "#evo-corner"
     ],
     "vpnmentor.com": [
         ".side-top-vendors-wrap"

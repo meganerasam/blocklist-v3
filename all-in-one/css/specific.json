@@ -1581,6 +1581,9 @@
     "ansa.it": [
         ".to-top"
     ],
+    "ansembed.net": [
+        "[id^=\"uix_\"]"
+    ],
     "antennebrandenburg.de": [
         "a[href=\"#top\"]"
     ],
@@ -18996,7 +18999,9 @@
     ],
     "ms.now": [
         "#GLOBAL_POPUP__container",
-        ".wp-block-msnbc-announcement"
+        ".wp-block-msnbc-announcement",
+        ".wp-block-rkv-event-promo",
+        "digioh-campaign"
     ],
     "msguides.com": [
         "#kknbnpcv",
@@ -21088,6 +21093,9 @@
         "div:has(> div > h2 > a[href=\"/advertise\"])",
         "div[class=\"relative flex max-md:order-3\"]:has(a[href=\"/advertise\"])",
         "div[class=\"relative flex\"]:has(a[href=\"/advertise\"])"
+    ],
+    "openapk.net": [
+        ".oa-ad"
     ],
     "openculture.com": [
         "#big-bottom-ad-single-posts"
@@ -32240,6 +32248,9 @@
         "#master1",
         "td[align=\"center\"][style=\"padding: 0px;\"]"
     ],
+    "vpnjantit.com": [
+        "#evo-corner"
+    ],
     "vpnmentor.com": [
         ".side-top-vendors-wrap"
     ],
@@ -34023,6 +34034,7 @@
         "body.font-yahoobeta > div.items-center:has(style)"
     ],
     "www.youtube.com": [
+        "#dismissible:has(> div > div > h2[aria-label=\"Recommendations not quite right?\"])",
         ".ytp-ce-playlist",
         ".ytp-pause-overlay",
         "tp-yt-paper-dialog.ytd-popup-container:has(> .ytd-popup-container > #options[class$=\"survey-renderer\"])"
