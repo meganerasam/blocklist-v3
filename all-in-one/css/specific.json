@@ -20716,6 +20716,7 @@
         ".billboard-overlay",
         ".single__outbrain",
         ".widget_nypost_dfp_ad_widget",
+        "[data-ad-target]",
         ".comments-inline-cta"
     ],
     "nysun.com": [
@@ -21372,6 +21373,7 @@
     "pagesix.com": [
         ".billboard-overlay",
         ".featured-image__wrapper > .nyp-video-player",
+        "[data-ad-target]",
         "#pagesix-app-flyout__wrapper",
         ".comments-inline-cta"
     ],

@@ -16881,7 +16881,8 @@
     "nypost.com": [
         ".billboard-overlay",
         ".single__outbrain",
-        ".widget_nypost_dfp_ad_widget"
+        ".widget_nypost_dfp_ad_widget",
+        "[data-ad-target]"
     ],
     "nysun.com": [
         ".mr-\\[-50vw\\]"
@@ -17403,7 +17404,8 @@
     ],
     "pagesix.com": [
         ".billboard-overlay",
-        ".featured-image__wrapper > .nyp-video-player"
+        ".featured-image__wrapper > .nyp-video-player",
+        "[data-ad-target]"
     ],
     "pahe.ink": [
         "[href^=\"https://theshorten.net/\"]",
