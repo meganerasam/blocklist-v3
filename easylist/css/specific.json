@@ -10703,6 +10703,9 @@
     "healthday.com": [
         ".aside-collection-ad-slot"
     ],
+    "healthdigest.com": [
+        ".raptive-video-player"
+    ],
     "healthgrades.com": [
         "[data-qa-target=\"leaderboard-ad\"]"
     ],
@@ -22322,6 +22325,9 @@
         ".ads",
         ".article-ads-wrapper",
         ".leaderboard"
+    ],
+    "stratechery.com": [
+        ".wp-image-20421"
     ],
     "strategicenergy.eu": [
         ".afc_popup",

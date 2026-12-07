@@ -12923,6 +12923,9 @@
     "healthday.com": [
         ".aside-collection-ad-slot"
     ],
+    "healthdigest.com": [
+        ".raptive-video-player"
+    ],
     "healthdirect.gov.au": [
         ".main_content-back-to-top"
     ],
@@ -27323,6 +27326,9 @@
         ".leaderboard",
         "#ei_subscribe",
         ".modal-backdrop"
+    ],
+    "stratechery.com": [
+        ".wp-image-20421"
     ],
     "strategicenergy.eu": [
         ".afc_popup",
