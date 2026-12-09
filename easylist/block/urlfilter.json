@@ -20495,8 +20495,11 @@
             "type": "block"
         },
         "condition": {
+            "resourceTypes": [
+                "xmlhttprequest"
+            ],
             "domainType": "thirdParty",
-            "urlFilter": "||wowtcgloot.com/share/?d="
+            "urlFilter": "||workers.dev/init|"
         }
     },
     {
@@ -20506,7 +20509,8 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wp.com/assets.sheetmusicplus.com/banner/"
+            "domainType": "thirdParty",
+            "urlFilter": "||wowtcgloot.com/share/?d="
         }
     },
     {
@@ -20516,7 +20520,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wp.com/assets.sheetmusicplus.com/smp/"
+            "urlFilter": "||wp.com/assets.sheetmusicplus.com/banner/"
         }
     },
     {
@@ -20526,7 +20530,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wp.com/bugsfighter.com/wp-content/uploads/2016/07/adguard-banner.png"
+            "urlFilter": "||wp.com/assets.sheetmusicplus.com/smp/"
         }
     },
     {
@@ -20536,7 +20540,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wp.com/static.shareasale.com/"
+            "urlFilter": "||wp.com/bugsfighter.com/wp-content/uploads/2016/07/adguard-banner.png"
         }
     },
     {
@@ -20546,7 +20550,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wpengine.com/wp-json/api/advanced_placement/api-in-article-ad/"
+            "urlFilter": "||wp.com/static.shareasale.com/"
         }
     },
     {
@@ -20556,11 +20560,21 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||wpzoom.com/images/aff/"
+            "urlFilter": "||wpengine.com/wp-json/api/advanced_placement/api-in-article-ad/"
         }
     },
     {
         "id": 1656,
+        "priority": 1,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||wpzoom.com/images/aff/"
+        }
+    },
+    {
+        "id": 1657,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20571,7 +20585,7 @@
         }
     },
     {
-        "id": 1657,
+        "id": 1658,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20581,7 +20595,7 @@
         }
     },
     {
-        "id": 1658,
+        "id": 1659,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20591,7 +20605,7 @@
         }
     },
     {
-        "id": 1659,
+        "id": 1660,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20601,7 +20615,7 @@
         }
     },
     {
-        "id": 1660,
+        "id": 1661,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20611,7 +20625,7 @@
         }
     },
     {
-        "id": 1661,
+        "id": 1662,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20621,7 +20635,7 @@
         }
     },
     {
-        "id": 1662,
+        "id": 1663,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20634,7 +20648,7 @@
         }
     },
     {
-        "id": 1663,
+        "id": 1664,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20644,7 +20658,7 @@
         }
     },
     {
-        "id": 1664,
+        "id": 1665,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20654,7 +20668,7 @@
         }
     },
     {
-        "id": 1665,
+        "id": 1666,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20664,7 +20678,7 @@
         }
     },
     {
-        "id": 1666,
+        "id": 1667,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20674,7 +20688,7 @@
         }
     },
     {
-        "id": 1667,
+        "id": 1668,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20684,7 +20698,7 @@
         }
     },
     {
-        "id": 1668,
+        "id": 1669,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20702,7 +20716,7 @@
         }
     },
     {
-        "id": 1669,
+        "id": 1670,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20712,7 +20726,7 @@
         }
     },
     {
-        "id": 1670,
+        "id": 1671,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20722,7 +20736,7 @@
         }
     },
     {
-        "id": 1671,
+        "id": 1672,
         "priority": 1,
         "action": {
             "type": "block"
@@ -20736,27 +20750,13 @@
         }
     },
     {
-        "id": 1672,
-        "priority": 1,
-        "action": {
-            "type": "block"
-        },
-        "condition": {
-            "urlFilter": "||cloudfront.net/?dfcdd="
-        }
-    },
-    {
         "id": 1673,
         "priority": 1,
         "action": {
             "type": "block"
         },
         "condition": {
-            "resourceTypes": [
-                "script"
-            ],
-            "domainType": "thirdParty",
-            "urlFilter": "||cloudfront.net/css/*.min.js"
+            "urlFilter": "||cloudfront.net/?dfcdd="
         }
     },
     {
@@ -20770,7 +20770,7 @@
                 "script"
             ],
             "domainType": "thirdParty",
-            "urlFilter": "||cloudfront.net/images/*-min.js"
+            "urlFilter": "||cloudfront.net/css/*.min.js"
         }
     },
     {
@@ -20780,7 +20780,11 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||cloudfront.net/js/script_tag/new/sca_affiliate_"
+            "resourceTypes": [
+                "script"
+            ],
+            "domainType": "thirdParty",
+            "urlFilter": "||cloudfront.net/images/*-min.js"
         }
     },
     {
@@ -20790,7 +20794,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||cloudfront.net/public/ct?cpguid=&"
+            "urlFilter": "||cloudfront.net/js/script_tag/new/sca_affiliate_"
         }
     },
     {
@@ -20800,7 +20804,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||cloudfront.net/public/external/v2/htmlxf."
+            "urlFilter": "||cloudfront.net/public/ct?cpguid=&"
         }
     },
     {
@@ -20810,7 +20814,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||d3584kspbipfh3.cloudfront.net/cm/"
+            "urlFilter": "||cloudfront.net/public/external/v2/htmlxf."
         }
     },
     {
@@ -20820,11 +20824,21 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||d3mmnnn9s2dcmq.cloudfront.net/shim/embed.js"
+            "urlFilter": "||d3584kspbipfh3.cloudfront.net/cm/"
         }
     },
     {
         "id": 1680,
+        "priority": 1,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||d3mmnnn9s2dcmq.cloudfront.net/shim/embed.js"
+        }
+    },
+    {
+        "id": 1681,
         "priority": 1,
         "action": {
             "type": "block"
