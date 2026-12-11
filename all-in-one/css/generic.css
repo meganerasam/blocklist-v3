@@ -1,7 +1,7 @@
 /*
  * generic.css 
  * Merged from adult, easylist, easyprivacy, fanboy
- * Generated: 2026-12-10 12:00:08 UTC
+ * Generated: 2026-12-11 12:45:49 UTC
  */
 
 #AC_ad,
@@ -5118,7 +5118,6 @@
 .ad-aps-wide,
 .ad-area--pd,
 .ad-area-small,
-.ad-area:not(.text-ad),
 .ad-article-breaker,
 .ad-article-inline,
 .ad-article-teaser,
@@ -5220,7 +5219,6 @@
 .ad-box1,
 .ad-box2,
 .ad-box3,
-.ad-box:not(#ad-banner):not(:empty),
 .ad-box_h,
 .ad-boxamp-wrapper,
 .ad-boxbottom,
