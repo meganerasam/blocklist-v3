@@ -1,7 +1,7 @@
 /*
  * generic.css 
  * Merged from adult, easylist, easyprivacy, fanboy
- * Generated: 2026-12-12 12:56:10 UTC
+ * Generated: 2026-12-13 10:44:58 UTC
  */
 
 #AC_ad,
@@ -2364,6 +2364,7 @@
 #desktop-sidebar-ad,
 #desktop_middle_ad_fixed,
 #desktop_top_ad_fixed,
+#detect_ad_empire,
 #dfp-ad-bottom-wrapper,
 #dfp-ad-container,
 #dfp-ad-floating,
@@ -2563,6 +2564,7 @@
 #feedburner_left,
 #feedburner_right,
 #feedburneremailwidget-3,
+#filter_ads_by_classname,
 #first-ads,
 #first_ad,
 #firstad,
@@ -5118,6 +5120,7 @@
 .ad-aps-wide,
 .ad-area--pd,
 .ad-area-small,
+.ad-area:not(.ad-box,
 .ad-article-breaker,
 .ad-article-inline,
 .ad-article-teaser,
@@ -5672,7 +5675,7 @@
 .ad-placeholder-leaderboard,
 .ad-placeholder-wrapper,
 .ad-placeholder-wrapper-dynamic,
-.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox),
+.ad-placeholder:not(#detect,
 .ad-placeholder__inner,
 .ad-placement-left,
 .ad-placement-right,
@@ -7904,6 +7907,7 @@
 .adsboth,
 .adsbottom,
 .adsbottombox,
+.adsbox),
 .adsbox--masthead,
 .adsbox-square,
 .adsbox970x90,
@@ -13332,6 +13336,7 @@
 .templates_ad_placement,
 .test-adsense,
 .testAd-holder,
+.text-ad),
 .text-ad-sitewide,
 .text-ad-top,
 .text-advertisement,
