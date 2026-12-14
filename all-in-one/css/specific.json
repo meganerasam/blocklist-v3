@@ -15588,7 +15588,10 @@
         "#adBanner"
     ],
     "kiiitv.com": [
-        ".ad"
+        ".ad",
+        ".old-ad",
+        ".old-taboola",
+        ".old-universal-ad"
     ],
     "kijiji.ca": [
         ".adChoices-804693302",
