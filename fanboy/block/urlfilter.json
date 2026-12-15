@@ -2944,7 +2944,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/plugins/rightclick/*"
+            "urlFilter": "/plugins/right-click-disable-orignal/*"
         }
     },
     {
@@ -2954,7 +2954,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/t42-content-protector/js/protector.min.js"
+            "urlFilter": "/plugins/rightclick/*"
         }
     },
     {
@@ -2964,7 +2964,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/cf-christmasification-public.js"
+            "urlFilter": "/t42-content-protector/js/protector.min.js"
         }
     },
     {
@@ -2974,7 +2974,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/cf-christmasification-public.min.js"
+            "urlFilter": "/cf-christmasification-public.js"
         }
     },
     {
@@ -2984,7 +2984,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/christmas-snow.js"
+            "urlFilter": "/cf-christmasification-public.min.js"
         }
     },
     {
@@ -2994,7 +2994,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/jquery.snow.js"
+            "urlFilter": "/christmas-snow.js"
         }
     },
     {
@@ -3004,7 +3004,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/letitsnow.min.js"
+            "urlFilter": "/jquery.snow.js"
         }
     },
     {
@@ -3014,7 +3014,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/magic-snowflakes/dist/snowflakes.min.js"
+            "urlFilter": "/letitsnow.min.js"
         }
     },
     {
@@ -3024,7 +3024,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/puresnow.js"
+            "urlFilter": "/magic-snowflakes/dist/snowflakes.min.js"
         }
     },
     {
@@ -3034,7 +3034,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/script/snow.js"
+            "urlFilter": "/puresnow.js"
         }
     },
     {
@@ -3044,7 +3044,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snow-fall.js"
+            "urlFilter": "/script/snow.js"
         }
     },
     {
@@ -3054,7 +3054,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snow-falling.js"
+            "urlFilter": "/snow-fall.js"
         }
     },
     {
@@ -3064,7 +3064,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snow-storm.js"
+            "urlFilter": "/snow-falling.js"
         }
     },
     {
@@ -3074,7 +3074,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snow.min.js"
+            "urlFilter": "/snow-storm.js"
         }
     },
     {
@@ -3084,7 +3084,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snow/snow.js"
+            "urlFilter": "/snow.min.js"
         }
     },
     {
@@ -3094,7 +3094,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowfall-master.min.js"
+            "urlFilter": "/snow/snow.js"
         }
     },
     {
@@ -3104,7 +3104,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowfall.jquery.js"
+            "urlFilter": "/snowfall-master.min.js"
         }
     },
     {
@@ -3114,7 +3114,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowfall.jquery.min.js"
+            "urlFilter": "/snowfall.jquery.js"
         }
     },
     {
@@ -3124,7 +3124,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowfall.js"
+            "urlFilter": "/snowfall.jquery.min.js"
         }
     },
     {
@@ -3134,7 +3134,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowfall.min.js"
+            "urlFilter": "/snowfall.js"
         }
     },
     {
@@ -3144,7 +3144,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowstorm-min.js"
+            "urlFilter": "/snowfall.min.js"
         }
     },
     {
@@ -3154,7 +3154,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowstorm.js"
+            "urlFilter": "/snowstorm-min.js"
         }
     },
     {
@@ -3164,7 +3164,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowstorm.min.js"
+            "urlFilter": "/snowstorm.js"
         }
     },
     {
@@ -3174,7 +3174,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/snowstorm2.js"
+            "urlFilter": "/snowstorm.min.js"
         }
     },
     {
@@ -3184,7 +3184,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/wp-snow-effect-pro-public.js"
+            "urlFilter": "/snowstorm2.js"
         }
     },
     {
@@ -3194,7 +3194,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/wp-snow-effect-pro/public/js/jsnow.js"
+            "urlFilter": "/wp-snow-effect-pro-public.js"
         }
     },
     {
@@ -3204,7 +3204,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/wp-snow-effect-public.js"
+            "urlFilter": "/wp-snow-effect-pro/public/js/jsnow.js"
         }
     },
     {
@@ -3214,7 +3214,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/wp-snow-effect/public/js/jsnow.js"
+            "urlFilter": "/wp-snow-effect-public.js"
         }
     },
     {
@@ -3224,7 +3224,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/journey/compiler/*"
+            "urlFilter": "/wp-snow-effect/public/js/jsnow.js"
         }
     },
     {
@@ -3234,7 +3234,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/popup-builder/public/sound/*"
+            "urlFilter": "/journey/compiler/*"
         }
     },
     {
@@ -3244,7 +3244,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/avada-to-top.js"
+            "urlFilter": "/popup-builder/public/sound/*"
         }
     },
     {
@@ -3254,7 +3254,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/back-top-btn.png"
+            "urlFilter": "/avada-to-top.js"
         }
     },
     {
@@ -3264,11 +3264,21 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/back_to_top.js"
+            "urlFilter": "/back-top-btn.png"
         }
     },
     {
         "id": 303,
+        "priority": 1,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "/back_to_top.js"
+        }
+    },
+    {
+        "id": 304,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3293,7 +3303,7 @@
         }
     },
     {
-        "id": 304,
+        "id": 305,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3303,7 +3313,7 @@
         }
     },
     {
-        "id": 305,
+        "id": 306,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3313,7 +3323,7 @@
         }
     },
     {
-        "id": 306,
+        "id": 307,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3323,7 +3333,7 @@
         }
     },
     {
-        "id": 307,
+        "id": 308,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3333,7 +3343,7 @@
         }
     },
     {
-        "id": 308,
+        "id": 309,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3343,7 +3353,7 @@
         }
     },
     {
-        "id": 309,
+        "id": 310,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3353,7 +3363,7 @@
         }
     },
     {
-        "id": 310,
+        "id": 311,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3363,7 +3373,7 @@
         }
     },
     {
-        "id": 311,
+        "id": 312,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3373,7 +3383,7 @@
         }
     },
     {
-        "id": 312,
+        "id": 313,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3383,7 +3393,7 @@
         }
     },
     {
-        "id": 313,
+        "id": 314,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3393,7 +3403,7 @@
         }
     },
     {
-        "id": 314,
+        "id": 315,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3403,7 +3413,7 @@
         }
     },
     {
-        "id": 315,
+        "id": 316,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3413,7 +3423,7 @@
         }
     },
     {
-        "id": 316,
+        "id": 317,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3423,7 +3433,7 @@
         }
     },
     {
-        "id": 317,
+        "id": 318,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3433,7 +3443,7 @@
         }
     },
     {
-        "id": 318,
+        "id": 319,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3443,7 +3453,7 @@
         }
     },
     {
-        "id": 319,
+        "id": 320,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3453,7 +3463,7 @@
         }
     },
     {
-        "id": 320,
+        "id": 321,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3463,7 +3473,7 @@
         }
     },
     {
-        "id": 321,
+        "id": 322,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3473,7 +3483,7 @@
         }
     },
     {
-        "id": 322,
+        "id": 323,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3483,7 +3493,7 @@
         }
     },
     {
-        "id": 323,
+        "id": 324,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3508,7 +3518,7 @@
         }
     },
     {
-        "id": 324,
+        "id": 325,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3518,7 +3528,7 @@
         }
     },
     {
-        "id": 325,
+        "id": 326,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3528,7 +3538,7 @@
         }
     },
     {
-        "id": 326,
+        "id": 327,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3538,7 +3548,7 @@
         }
     },
     {
-        "id": 327,
+        "id": 328,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3548,7 +3558,7 @@
         }
     },
     {
-        "id": 328,
+        "id": 329,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3558,7 +3568,7 @@
         }
     },
     {
-        "id": 329,
+        "id": 330,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3568,7 +3578,7 @@
         }
     },
     {
-        "id": 330,
+        "id": 331,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3578,7 +3588,7 @@
         }
     },
     {
-        "id": 331,
+        "id": 332,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3588,7 +3598,7 @@
         }
     },
     {
-        "id": 332,
+        "id": 333,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3598,7 +3608,7 @@
         }
     },
     {
-        "id": 333,
+        "id": 334,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3608,7 +3618,7 @@
         }
     },
     {
-        "id": 334,
+        "id": 335,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3618,7 +3628,7 @@
         }
     },
     {
-        "id": 335,
+        "id": 336,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3628,7 +3638,7 @@
         }
     },
     {
-        "id": 336,
+        "id": 337,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3638,7 +3648,7 @@
         }
     },
     {
-        "id": 337,
+        "id": 338,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3648,7 +3658,7 @@
         }
     },
     {
-        "id": 338,
+        "id": 339,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3658,26 +3668,13 @@
         }
     },
     {
-        "id": 339,
-        "priority": 1,
-        "action": {
-            "type": "block"
-        },
-        "condition": {
-            "urlFilter": "_backToTop."
-        }
-    },
-    {
         "id": 340,
         "priority": 1,
         "action": {
             "type": "block"
         },
         "condition": {
-            "resourceTypes": [
-                "sub_frame"
-            ],
-            "urlFilter": "/banner/videos/player.htm?"
+            "urlFilter": "_backToTop."
         }
     },
     {
@@ -3690,7 +3687,7 @@
             "resourceTypes": [
                 "sub_frame"
             ],
-            "urlFilter": "/plugin/banner/videos/*"
+            "urlFilter": "/banner/videos/player.htm?"
         }
     },
     {
@@ -3700,7 +3697,10 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/jquery.particleground.js"
+            "resourceTypes": [
+                "sub_frame"
+            ],
+            "urlFilter": "/plugin/banner/videos/*"
         }
     },
     {
@@ -3710,7 +3710,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/particles-sel.js"
+            "urlFilter": "/jquery.particleground.js"
         }
     },
     {
@@ -3720,7 +3720,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "/particles.min.js"
+            "urlFilter": "/particles-sel.js"
         }
     },
     {
@@ -3730,7 +3730,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||av-northern-apps.com/js/agecheckerplus_"
+            "urlFilter": "/particles.min.js"
         }
     },
     {
@@ -3740,7 +3740,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||static.elfsight.com/apps/age-verification/"
+            "urlFilter": "||av-northern-apps.com/js/agecheckerplus_"
         }
     },
     {
@@ -3750,7 +3750,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||support.xxx/age_check.js"
+            "urlFilter": "||static.elfsight.com/apps/age-verification/"
         }
     },
     {
@@ -3760,11 +3760,21 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||zooomyapps.com/age/ZooomyAgeVerify.js"
+            "urlFilter": "||support.xxx/age_check.js"
         }
     },
     {
         "id": 349,
+        "priority": 1,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||zooomyapps.com/age/ZooomyAgeVerify.js"
+        }
+    },
+    {
+        "id": 350,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3781,7 +3791,7 @@
         }
     },
     {
-        "id": 350,
+        "id": 351,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3791,7 +3801,7 @@
         }
     },
     {
-        "id": 351,
+        "id": 352,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3801,7 +3811,7 @@
         }
     },
     {
-        "id": 352,
+        "id": 353,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3811,7 +3821,7 @@
         }
     },
     {
-        "id": 353,
+        "id": 354,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3821,7 +3831,7 @@
         }
     },
     {
-        "id": 354,
+        "id": 355,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3831,7 +3841,7 @@
         }
     },
     {
-        "id": 355,
+        "id": 356,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3841,7 +3851,7 @@
         }
     },
     {
-        "id": 356,
+        "id": 357,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3851,7 +3861,7 @@
         }
     },
     {
-        "id": 357,
+        "id": 358,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3861,7 +3871,7 @@
         }
     },
     {
-        "id": 358,
+        "id": 359,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3871,7 +3881,7 @@
         }
     },
     {
-        "id": 359,
+        "id": 360,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3881,7 +3891,7 @@
         }
     },
     {
-        "id": 360,
+        "id": 361,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3891,7 +3901,7 @@
         }
     },
     {
-        "id": 361,
+        "id": 362,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3901,7 +3911,7 @@
         }
     },
     {
-        "id": 362,
+        "id": 363,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3911,7 +3921,7 @@
         }
     },
     {
-        "id": 363,
+        "id": 364,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3921,7 +3931,7 @@
         }
     },
     {
-        "id": 364,
+        "id": 365,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3931,7 +3941,7 @@
         }
     },
     {
-        "id": 365,
+        "id": 366,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3941,7 +3951,7 @@
         }
     },
     {
-        "id": 366,
+        "id": 367,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3951,7 +3961,7 @@
         }
     },
     {
-        "id": 367,
+        "id": 368,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3961,7 +3971,7 @@
         }
     },
     {
-        "id": 368,
+        "id": 369,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3971,7 +3981,7 @@
         }
     },
     {
-        "id": 369,
+        "id": 370,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3981,7 +3991,7 @@
         }
     },
     {
-        "id": 370,
+        "id": 371,
         "priority": 1,
         "action": {
             "type": "block"
@@ -3991,7 +4001,7 @@
         }
     },
     {
-        "id": 371,
+        "id": 372,
         "priority": 1,
         "action": {
             "type": "block"

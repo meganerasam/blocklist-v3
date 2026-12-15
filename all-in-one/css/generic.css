@@ -1,7 +1,7 @@
 /*
  * generic.css 
  * Merged from adult, easylist, easyprivacy, fanboy
- * Generated: 2026-12-14 11:31:14 UTC
+ * Generated: 2026-12-15 17:35:08 UTC
  */
 
 #AC_ad,
@@ -10058,6 +10058,7 @@
 .dcmads,
 .dd-ad,
 .dd-ad-container,
+.dd-dialog-wrapper .response__promoted,
 .dd_ajax_float,
 .deckAd,
 .deckads,

@@ -6067,12 +6067,38 @@
             "type": "allow"
         },
         "condition": {
+            "initiatorDomains": [
+                "finanzen.ch"
+            ],
+            "urlFilter": "||adnz.co/dmp/publisher.js"
+        }
+    },
+    {
+        "id": 377,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "initiatorDomains": [
+                "finanzen.ch"
+            ],
+            "urlFilter": "||adnz.co/header.js?adTagId="
+        }
+    },
+    {
+        "id": 378,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
             "domainType": "firstParty",
             "urlFilter": "||ads-i.org/images/ads3.jpg"
         }
     },
     {
-        "id": 377,
+        "id": 379,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6085,7 +6111,7 @@
         }
     },
     {
-        "id": 378,
+        "id": 380,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6101,7 +6127,7 @@
         }
     },
     {
-        "id": 379,
+        "id": 381,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6114,7 +6140,7 @@
         }
     },
     {
-        "id": 380,
+        "id": 382,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6130,7 +6156,7 @@
         }
     },
     {
-        "id": 381,
+        "id": 383,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6148,7 +6174,7 @@
         }
     },
     {
-        "id": 382,
+        "id": 384,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6156,34 +6182,6 @@
         "condition": {
             "domainType": "firstParty",
             "urlFilter": "||api.friends.ponta.jp/api/"
-        }
-    },
-    {
-        "id": 383,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||arukikata.com/images_ad/"
-        }
-    },
-    {
-        "id": 384,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||asahi.com/ads/"
         }
     },
     {
@@ -6197,11 +6195,39 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||ascii.jp/img/ad/"
+            "urlFilter": "||arukikata.com/images_ad/"
         }
     },
     {
         "id": 386,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||asahi.com/ads/"
+        }
+    },
+    {
+        "id": 387,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||ascii.jp/img/ad/"
+        }
+    },
+    {
+        "id": 388,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6217,7 +6243,7 @@
         }
     },
     {
-        "id": 387,
+        "id": 389,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6233,7 +6259,7 @@
         }
     },
     {
-        "id": 388,
+        "id": 390,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6246,7 +6272,7 @@
         }
     },
     {
-        "id": 389,
+        "id": 391,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6257,7 +6283,7 @@
         }
     },
     {
-        "id": 390,
+        "id": 392,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6268,7 +6294,7 @@
         }
     },
     {
-        "id": 391,
+        "id": 393,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6281,7 +6307,7 @@
         }
     },
     {
-        "id": 392,
+        "id": 394,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6294,7 +6320,7 @@
         }
     },
     {
-        "id": 393,
+        "id": 395,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6308,7 +6334,7 @@
         }
     },
     {
-        "id": 394,
+        "id": 396,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6319,7 +6345,7 @@
         }
     },
     {
-        "id": 395,
+        "id": 397,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6332,7 +6358,7 @@
         }
     },
     {
-        "id": 396,
+        "id": 398,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6346,7 +6372,7 @@
         }
     },
     {
-        "id": 397,
+        "id": 399,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6356,7 +6382,7 @@
         }
     },
     {
-        "id": 398,
+        "id": 400,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6370,7 +6396,7 @@
         }
     },
     {
-        "id": 399,
+        "id": 401,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6383,7 +6409,7 @@
         }
     },
     {
-        "id": 400,
+        "id": 402,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6399,7 +6425,7 @@
         }
     },
     {
-        "id": 401,
+        "id": 403,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6412,7 +6438,7 @@
         }
     },
     {
-        "id": 402,
+        "id": 404,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6422,7 +6448,7 @@
         }
     },
     {
-        "id": 403,
+        "id": 405,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6432,7 +6458,7 @@
         }
     },
     {
-        "id": 404,
+        "id": 406,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6442,7 +6468,7 @@
         }
     },
     {
-        "id": 405,
+        "id": 407,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6453,7 +6479,7 @@
         }
     },
     {
-        "id": 406,
+        "id": 408,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6464,7 +6490,7 @@
         }
     },
     {
-        "id": 407,
+        "id": 409,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6480,7 +6506,7 @@
         }
     },
     {
-        "id": 408,
+        "id": 410,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6493,7 +6519,7 @@
         }
     },
     {
-        "id": 409,
+        "id": 411,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6504,7 +6530,7 @@
         }
     },
     {
-        "id": 410,
+        "id": 412,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6515,7 +6541,7 @@
         }
     },
     {
-        "id": 411,
+        "id": 413,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6529,7 +6555,7 @@
         }
     },
     {
-        "id": 412,
+        "id": 414,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6545,7 +6571,7 @@
         }
     },
     {
-        "id": 413,
+        "id": 415,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6558,7 +6584,7 @@
         }
     },
     {
-        "id": 414,
+        "id": 416,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6568,31 +6594,6 @@
                 "ncsoft.jp"
             ],
             "urlFilter": "||googleadservices.com/pagead/conversion.js"
-        }
-    },
-    {
-        "id": 415,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||gunosy.co.jp/img/ad/"
-        }
-    },
-    {
-        "id": 416,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "domainType": "firstParty",
-            "urlFilter": "||h1g.jp/img/ad/ad_heigu.html"
         }
     },
     {
@@ -6606,11 +6607,36 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||hinagiku-u.ed.jp/wp54/wp-content/themes/hinagiku/images/"
+            "urlFilter": "||gunosy.co.jp/img/ad/"
         }
     },
     {
         "id": 418,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "domainType": "firstParty",
+            "urlFilter": "||h1g.jp/img/ad/ad_heigu.html"
+        }
+    },
+    {
+        "id": 419,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||hinagiku-u.ed.jp/wp54/wp-content/themes/hinagiku/images/"
+        }
+    },
+    {
+        "id": 420,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6624,7 +6650,7 @@
         }
     },
     {
-        "id": 419,
+        "id": 421,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6640,7 +6666,7 @@
         }
     },
     {
-        "id": 420,
+        "id": 422,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6654,7 +6680,7 @@
         }
     },
     {
-        "id": 421,
+        "id": 423,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6665,7 +6691,7 @@
         }
     },
     {
-        "id": 422,
+        "id": 424,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6676,7 +6702,7 @@
         }
     },
     {
-        "id": 423,
+        "id": 425,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6687,7 +6713,7 @@
         }
     },
     {
-        "id": 424,
+        "id": 426,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6695,33 +6721,6 @@
         "condition": {
             "domainType": "firstParty",
             "urlFilter": "||img.rakudaclub.com/adv/"
-        }
-    },
-    {
-        "id": 425,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||infotop.jp/html/ad/"
-        }
-    },
-    {
-        "id": 426,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "initiatorDomains": [
-                "valesdegasolina.mx"
-            ],
-            "urlFilter": "||intelyvale.com.mx/ads/images/"
         }
     },
     {
@@ -6735,11 +6734,38 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||jmedj.co.jp/files/"
+            "urlFilter": "||infotop.jp/html/ad/"
         }
     },
     {
         "id": 428,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "initiatorDomains": [
+                "valesdegasolina.mx"
+            ],
+            "urlFilter": "||intelyvale.com.mx/ads/images/"
+        }
+    },
+    {
+        "id": 429,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||jmedj.co.jp/files/"
+        }
+    },
+    {
+        "id": 430,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6750,7 +6776,7 @@
         }
     },
     {
-        "id": 429,
+        "id": 431,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6761,7 +6787,7 @@
         }
     },
     {
-        "id": 430,
+        "id": 432,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6771,7 +6797,7 @@
         }
     },
     {
-        "id": 431,
+        "id": 433,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6785,7 +6811,7 @@
         }
     },
     {
-        "id": 432,
+        "id": 434,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6801,7 +6827,7 @@
         }
     },
     {
-        "id": 433,
+        "id": 435,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6812,7 +6838,7 @@
         }
     },
     {
-        "id": 434,
+        "id": 436,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6825,7 +6851,7 @@
         }
     },
     {
-        "id": 435,
+        "id": 437,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6838,7 +6864,7 @@
         }
     },
     {
-        "id": 436,
+        "id": 438,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6849,7 +6875,7 @@
         }
     },
     {
-        "id": 437,
+        "id": 439,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6860,38 +6886,13 @@
         }
     },
     {
-        "id": 438,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "urlFilter": "||minigame.aeriagames.jp/css/videoad.css"
-        }
-    },
-    {
-        "id": 439,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||minyu-net.com/parts/ad/banner/"
-        }
-    },
-    {
         "id": 440,
         "priority": 2,
         "action": {
             "type": "allow"
         },
         "condition": {
-            "domainType": "firstParty",
-            "urlFilter": "||mistore.jp/content/dam/isetan_mitsukoshi/advertise/"
+            "urlFilter": "||minigame.aeriagames.jp/css/videoad.css"
         }
     },
     {
@@ -6905,11 +6906,36 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||mjhobbymassan.se/r/annonser/"
+            "urlFilter": "||minyu-net.com/parts/ad/banner/"
         }
     },
     {
         "id": 442,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "domainType": "firstParty",
+            "urlFilter": "||mistore.jp/content/dam/isetan_mitsukoshi/advertise/"
+        }
+    },
+    {
+        "id": 443,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||mjhobbymassan.se/r/annonser/"
+        }
+    },
+    {
+        "id": 444,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6925,7 +6951,7 @@
         }
     },
     {
-        "id": 443,
+        "id": 445,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6935,7 +6961,7 @@
         }
     },
     {
-        "id": 444,
+        "id": 446,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6946,7 +6972,7 @@
         }
     },
     {
-        "id": 445,
+        "id": 447,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6959,7 +6985,7 @@
         }
     },
     {
-        "id": 446,
+        "id": 448,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6970,7 +6996,7 @@
         }
     },
     {
-        "id": 447,
+        "id": 449,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6981,7 +7007,7 @@
         }
     },
     {
-        "id": 448,
+        "id": 450,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -6992,7 +7018,7 @@
         }
     },
     {
-        "id": 449,
+        "id": 451,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7003,7 +7029,7 @@
         }
     },
     {
-        "id": 450,
+        "id": 452,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7016,7 +7042,7 @@
         }
     },
     {
-        "id": 451,
+        "id": 453,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7027,7 +7053,7 @@
         }
     },
     {
-        "id": 452,
+        "id": 454,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7038,7 +7064,7 @@
         }
     },
     {
-        "id": 453,
+        "id": 455,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7051,7 +7077,7 @@
         }
     },
     {
-        "id": 454,
+        "id": 456,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7062,7 +7088,7 @@
         }
     },
     {
-        "id": 455,
+        "id": 457,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7073,7 +7099,7 @@
         }
     },
     {
-        "id": 456,
+        "id": 458,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7086,7 +7112,7 @@
         }
     },
     {
-        "id": 457,
+        "id": 459,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7099,7 +7125,7 @@
         }
     },
     {
-        "id": 458,
+        "id": 460,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7112,7 +7138,7 @@
         }
     },
     {
-        "id": 459,
+        "id": 461,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7123,7 +7149,7 @@
         }
     },
     {
-        "id": 460,
+        "id": 462,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7139,7 +7165,7 @@
         }
     },
     {
-        "id": 461,
+        "id": 463,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7155,7 +7181,7 @@
         }
     },
     {
-        "id": 462,
+        "id": 464,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7166,7 +7192,7 @@
         }
     },
     {
-        "id": 463,
+        "id": 465,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7179,7 +7205,7 @@
         }
     },
     {
-        "id": 464,
+        "id": 466,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7192,7 +7218,7 @@
         }
     },
     {
-        "id": 465,
+        "id": 467,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7203,7 +7229,7 @@
         }
     },
     {
-        "id": 466,
+        "id": 468,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7220,7 +7246,7 @@
         }
     },
     {
-        "id": 467,
+        "id": 469,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7230,7 +7256,7 @@
         }
     },
     {
-        "id": 468,
+        "id": 470,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7244,7 +7270,7 @@
         }
     },
     {
-        "id": 469,
+        "id": 471,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7260,7 +7286,7 @@
         }
     },
     {
-        "id": 470,
+        "id": 472,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7270,7 +7296,7 @@
         }
     },
     {
-        "id": 471,
+        "id": 473,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7281,7 +7307,7 @@
         }
     },
     {
-        "id": 472,
+        "id": 474,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7299,7 +7325,7 @@
         }
     },
     {
-        "id": 473,
+        "id": 475,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7315,7 +7341,7 @@
         }
     },
     {
-        "id": 474,
+        "id": 476,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7328,7 +7354,7 @@
         }
     },
     {
-        "id": 475,
+        "id": 477,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7341,7 +7367,7 @@
         }
     },
     {
-        "id": 476,
+        "id": 478,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7351,7 +7377,7 @@
         }
     },
     {
-        "id": 477,
+        "id": 479,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7362,7 +7388,7 @@
         }
     },
     {
-        "id": 478,
+        "id": 480,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7375,7 +7401,7 @@
         }
     },
     {
-        "id": 479,
+        "id": 481,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7391,7 +7417,7 @@
         }
     },
     {
-        "id": 480,
+        "id": 482,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7405,7 +7431,7 @@
         }
     },
     {
-        "id": 481,
+        "id": 483,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7416,7 +7442,7 @@
         }
     },
     {
-        "id": 482,
+        "id": 484,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7427,7 +7453,7 @@
         }
     },
     {
-        "id": 483,
+        "id": 485,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7438,7 +7464,7 @@
         }
     },
     {
-        "id": 484,
+        "id": 486,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7451,7 +7477,7 @@
         }
     },
     {
-        "id": 485,
+        "id": 487,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7464,7 +7490,7 @@
         }
     },
     {
-        "id": 486,
+        "id": 488,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7475,7 +7501,7 @@
         }
     },
     {
-        "id": 487,
+        "id": 489,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7483,34 +7509,6 @@
         "condition": {
             "domainType": "firstParty",
             "urlFilter": "||47news.jp/static/special/*/300x250_640x480.webp"
-        }
-    },
-    {
-        "id": 488,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||anitasrecipes.com/Content/Images/Recipes/"
-        }
-    },
-    {
-        "id": 489,
-        "priority": 2,
-        "action": {
-            "type": "allow"
-        },
-        "condition": {
-            "resourceTypes": [
-                "image"
-            ],
-            "domainType": "firstParty",
-            "urlFilter": "||arnhemland-safaris.com/images/made/"
         }
     },
     {
@@ -7524,7 +7522,7 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||banner-hiroba.com/wp-content/uploads/"
+            "urlFilter": "||anitasrecipes.com/Content/Images/Recipes/"
         }
     },
     {
@@ -7538,7 +7536,7 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||crystalmark.info/wp-content/uploads/*-300x250."
+            "urlFilter": "||arnhemland-safaris.com/images/made/"
         }
     },
     {
@@ -7552,7 +7550,7 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||crystalmark.info/wp-content/uploads/sites/"
+            "urlFilter": "||banner-hiroba.com/wp-content/uploads/"
         }
     },
     {
@@ -7562,8 +7560,11 @@
             "type": "allow"
         },
         "condition": {
+            "resourceTypes": [
+                "image"
+            ],
             "domainType": "firstParty",
-            "urlFilter": "||esko.cloud^*_300x600_"
+            "urlFilter": "||crystalmark.info/wp-content/uploads/*-300x250."
         }
     },
     {
@@ -7577,7 +7578,7 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||government-and-constitution.org/images/presidential-seal-300-250.gif"
+            "urlFilter": "||crystalmark.info/wp-content/uploads/sites/"
         }
     },
     {
@@ -7587,11 +7588,8 @@
             "type": "allow"
         },
         "condition": {
-            "resourceTypes": [
-                "image"
-            ],
             "domainType": "firstParty",
-            "urlFilter": "||hiveworkscomics.com/frontboxes/300x250_"
+            "urlFilter": "||esko.cloud^*_300x600_"
         }
     },
     {
@@ -7601,8 +7599,11 @@
             "type": "allow"
         },
         "condition": {
+            "resourceTypes": [
+                "image"
+            ],
             "domainType": "firstParty",
-            "urlFilter": "||img.cf.47news.jp/static/*/300x250"
+            "urlFilter": "||government-and-constitution.org/images/presidential-seal-300-250.gif"
         }
     },
     {
@@ -7616,7 +7617,7 @@
                 "image"
             ],
             "domainType": "firstParty",
-            "urlFilter": "||img.tile.expert/*/*_300x600_"
+            "urlFilter": "||hiveworkscomics.com/frontboxes/300x250_"
         }
     },
     {
@@ -7627,11 +7628,36 @@
         },
         "condition": {
             "domainType": "firstParty",
-            "urlFilter": "||keibana.com/wp-content/uploads/*/300x250_"
+            "urlFilter": "||img.cf.47news.jp/static/*/300x250"
         }
     },
     {
         "id": 499,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "resourceTypes": [
+                "image"
+            ],
+            "domainType": "firstParty",
+            "urlFilter": "||img.tile.expert/*/*_300x600_"
+        }
+    },
+    {
+        "id": 500,
+        "priority": 2,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "domainType": "firstParty",
+            "urlFilter": "||keibana.com/wp-content/uploads/*/300x250_"
+        }
+    },
+    {
+        "id": 501,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7645,7 +7671,7 @@
         }
     },
     {
-        "id": 500,
+        "id": 502,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7659,7 +7685,7 @@
         }
     },
     {
-        "id": 501,
+        "id": 503,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7673,7 +7699,7 @@
         }
     },
     {
-        "id": 502,
+        "id": 504,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7687,7 +7713,7 @@
         }
     },
     {
-        "id": 503,
+        "id": 505,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7701,7 +7727,7 @@
         }
     },
     {
-        "id": 504,
+        "id": 506,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7715,7 +7741,7 @@
         }
     },
     {
-        "id": 505,
+        "id": 507,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7729,7 +7755,7 @@
         }
     },
     {
-        "id": 506,
+        "id": 508,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7742,7 +7768,7 @@
         }
     },
     {
-        "id": 507,
+        "id": 509,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7756,7 +7782,7 @@
         }
     },
     {
-        "id": 508,
+        "id": 510,
         "priority": 2,
         "action": {
             "type": "allow"
@@ -7770,7 +7796,7 @@
         }
     },
     {
-        "id": 509,
+        "id": 511,
         "priority": 2,
         "action": {
             "type": "allow"
