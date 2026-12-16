@@ -11877,6 +11877,7 @@
         ".hb-video-ad"
     ],
     "github.com": [
+        "div[data-ccr-holiday-offer-card]",
         ".js-notice-dismiss[data-analytics-visible]",
         ".marketing-banner",
         ".signup-prompt"
@@ -17295,7 +17296,7 @@
         ".sidebar .widget_media_image"
     ],
     "maisonsdumonde.com": [
-        "[data-el=\"product-card-grid\"] article:has([data-el=\"product-card__sponsored\"])"
+        "[data-el=\"product-card-grid\"] > div:has(> article [data-el=\"product-card__sponsored\"])"
     ],
     "majic945.com": [
         ".module-recommended"
@@ -22173,14 +22174,10 @@
         "#skinnerAdClosebtn",
         ".skinnerAd"
     ],
-    "pinterest.*": [
-        "div[data-grid-item]:has([data-test-pin-id] [data-test-id^=\"one-tap-desktop\"] > a[href^=\"http\"][rel=\"nofollow\"]):not(body > div)"
-    ],
     "pinterest.com": [
         "[data-grid-item=\"true\"]:has([data-test-id=\"pinrep-footer\"] a[rel=\"nofollow\"])",
         "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*=\"/pin/\"]))",
         "[role=\"listitem\"]:has([class=\"box_k\"] + [class=\"box_k marginTop100_1u\"]):not(:has([href*=\"/pin/\"]))",
-        "a[href*=\"&epik=\"]",
         "#credential_picker_container",
         "#credential_picker_iframe"
     ],

@@ -9842,6 +9842,9 @@
         ".hb-static-banner-div",
         ".hb-video-ad"
     ],
+    "github.com": [
+        "div[data-ccr-holiday-offer-card]"
+    ],
     "giveawayoftheday.com": [
         ".center_ab",
         ".top_ab"
@@ -14149,7 +14152,7 @@
         ".sidebar .widget_media_image"
     ],
     "maisonsdumonde.com": [
-        "[data-el=\"product-card-grid\"] article:has([data-el=\"product-card__sponsored\"])"
+        "[data-el=\"product-card-grid\"] > div:has(> article [data-el=\"product-card__sponsored\"])"
     ],
     "majorgeeks.com": [
         "#op1-ad",
@@ -18042,14 +18045,10 @@
         "#skinnerAdClosebtn",
         ".skinnerAd"
     ],
-    "pinterest.*": [
-        "div[data-grid-item]:has([data-test-pin-id] [data-test-id^=\"one-tap-desktop\"] > a[href^=\"http\"][rel=\"nofollow\"]):not(body > div)"
-    ],
     "pinterest.com": [
         "[data-grid-item=\"true\"]:has([data-test-id=\"pinrep-footer\"] a[rel=\"nofollow\"])",
         "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*=\"/pin/\"]))",
-        "[role=\"listitem\"]:has([class=\"box_k\"] + [class=\"box_k marginTop100_1u\"]):not(:has([href*=\"/pin/\"]))",
-        "a[href*=\"&epik=\"]"
+        "[role=\"listitem\"]:has([class=\"box_k\"] + [class=\"box_k marginTop100_1u\"]):not(:has([href*=\"/pin/\"]))"
     ],
     "pintprice.com": [
         "#adspace"
