@@ -1909,7 +1909,7 @@
             "type": "block"
         },
         "condition": {
-            "urlFilter": "||browserling.com/js/sale.js"
+            "urlFilter": "||browserling.com/js/sale2.js"
         }
     },
     {
