@@ -1,7 +1,7 @@
 /*
  * generic.css 
  * Merged from adult, easylist, easyprivacy, fanboy
- * Generated: 2026-12-22 04:50:01 UTC
+ * Generated: 2026-12-23 03:58:53 UTC
  */
 
 #AC_ad,
@@ -1335,6 +1335,7 @@
 #adsLREC,
 #adsLeft,
 #adsLinkFooter,
+#adsMiddle,
 #adsMobileFixed,
 #adsMpu,
 #adsPanel,
@@ -14034,6 +14035,7 @@ DFP-AD,
 [href^="https://aads.com/campaigns/"],
 [href^="https://ad.admitad.com/"],
 [href^="https://ad1.adfarm1.adition.com/"],
+[href^="https://affil.trezor.io"],
 [href^="https://affiliate.fastcomet.com/"] > img,
 [href^="https://antiagingbed.com/discount/"] > img,
 [href^="https://ap.octopuspop.com/click/"] > img,

@@ -1551,6 +1551,9 @@
         "#site-theme",
         "#site-theme-foot"
     ],
+    "animesuperhero.com": [
+        "[data-widget-key=\"monuadsafterspotlight\"]"
+    ],
     "aninews.in": [
         "#parentDiv0"
     ],
@@ -6414,8 +6417,10 @@
         "#cn-header-placeholder",
         ".a49292cf69626",
         ".b6470de94dc",
+        ".footer-sticky-placeholder",
         ".rexas-presale",
-        ".sponsored-button-group"
+        ".sponsored-button-group",
+        "[data-rail-corner]"
     ],
     "cryptobizmagazine.com": [
         "#go-top"
@@ -6455,6 +6460,8 @@
     ],
     "cryptonomist.ch": [
         ".ads",
+        ".cn-aff",
+        ".cn-sec--partner",
         ".scrollup"
     ],
     "cryptopolitan.com": [
@@ -6680,6 +6687,9 @@
     ],
     "cybersecuritynews.com": [
         ".td-header-sp-recs"
+    ],
+    "cybo.com": [
+        ".ad-container"
     ],
     "cyclenews.com": [
         "#pamnew"
@@ -26208,6 +26218,7 @@
     "skylinewebcams.com": [
         "#hostedby",
         "#skylinewebcams-ads2",
+        ".adbox",
         ".cam-vert",
         ".text-center.cam-light",
         "[style=\"width:100%;text-align:center\"]"
@@ -28721,6 +28732,7 @@
         ".bottom-5",
         ".fixedUnit",
         ".fullWidthDisplay",
+        ".home-sponsored",
         ".stickyFooter",
         ".strip-ad--top",
         ".theblockpro",
@@ -33846,6 +33858,9 @@
         ".adv2WA1440",
         ".navigation"
     ],
+    "worldcam.eu": [
+        ".adv-webcam-wrapper"
+    ],
     "worldcrunch.com": [
         "#wc_leaderboard",
         ".newspack-placeholder"
@@ -34150,7 +34165,8 @@
         "#dismissible:has(> div > div > h2[aria-label=\"Recommendations not quite right?\"])",
         ".ytp-ce-playlist",
         ".ytp-pause-overlay",
-        "tp-yt-paper-dialog.ytd-popup-container:has(> .ytd-popup-container > #options[class$=\"survey-renderer\"])"
+        "tp-yt-paper-dialog.ytd-popup-container:has(> .ytd-popup-container > #options[class$=\"survey-renderer\"])",
+        "ytd-brand-video-shelf-renderer:has(a[href*=\"/channel_memberships\"])"
     ],
     "wxii12.com": [
         "[class]:has(>[data-type])",
@@ -34329,6 +34345,9 @@
     ],
     "xranks.com": [
         ".extension"
+    ],
+    "xrpscan.com": [
+        "[data-testid=\"banner-ad\"]"
     ],
     "xshemale.nl": [
         "#importantnotification"
@@ -34633,6 +34652,7 @@
         ".ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer",
         ".ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer",
         ".ytp-suggested-action > .ytp-suggested-action-badge",
+        ".ytp-timely-shelf-overlay",
         "yt-overlay-product-sticker",
         "ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope",
         "ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)",
