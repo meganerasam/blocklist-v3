@@ -120,6 +120,10 @@
         ".not_vn",
         "[alt=\"Advertisement\"]"
     ],
+    "2ip.io": [
+        ".ad-container",
+        "[src^=\"https://static.2ip.io/banners/\"]"
+    ],
     "2ip.me": [
         ".menu_banner"
     ],
@@ -3277,11 +3281,6 @@
     "buildcores.com": [
         "li.group\\/menu-item:has(a[href=\"/sponsored\"])"
     ],
-    "builtbybit.com": [
-        ".resourceSidebar-belowContent > div > .block:has(.block-container a[href=\"https://tebex.io/\"])",
-        "[style=\"margin-top: 20px; display: flex; justify-content: center;\"]",
-        "center[style=\"margin-top: 20px\"]"
-    ],
     "bulinews.com": [
         ".bulinews-ad"
     ],
@@ -4510,26 +4509,11 @@
     ],
     "cnx-software.com": [
         "#fixeddbar",
-        "#text-10",
-        "#text-26",
-        "#text-27",
-        ".g",
-        ".gsonoff",
-        ".header-top",
-        ".widget_text.widget:has([href*=\"?utm\"])",
         "[href*=\"aliexpress.com/item/\"]",
-        "[href*=\"banner\"]",
-        "[href*=\"bit.ly/\"]",
-        "[href*=\"url2.cnx-software.com/\"]",
-        "[href*=\"url3.cnx-software.com/\"]",
-        "[href=\"https://www.youyeetoo.com/\"]",
         "[href^=\"https://ugoos.com/\"]",
-        "[href^=\"https://url4.cnx-software.com/\"]",
+        "[href^=\"https://url5.cnx-software.com/\"]",
         "[href^=\"https://www.aliexpress.com/\"]",
-        "[href^=\"https://www.armdesigner.com/\"]",
-        "[href^=\"https://www.mekotronics.com/\"]",
         "[href^=\"https://www.rikomagic.com/\"]",
-        "a[href^=\"https://rock.sh/\"]",
         "img[alt=\"ArmSoM CM5 - Raspberry Pi CM4 alternative with Rockchip RK3576 SoC\"]",
         "img[alt=\"Cincoze industrial GPU computers\"]",
         "img[alt=\"I-PI SMARC Intel Amston Lake devkit\"]",
@@ -4583,8 +4567,7 @@
         ".sponsor-rail"
     ],
     "coffeeordie.com": [
-        ".BannerPromo-desktop",
-        "div.HtmlModule > [href]"
+        ".builder-block > picture"
     ],
     "coin360.com": [
         ".GuYYbg",
@@ -6830,9 +6813,6 @@
     "durhamtimes.co.uk": [
         ".mpu"
     ],
-    "dustinabbott.net": [
-        "center > a > img"
-    ],
     "dutchnews.nl": [
         ".ad-container",
         ".small-add-block"
@@ -6891,10 +6871,6 @@
     ],
     "eastoregonian.com": [
         ".one_by_one_group"
-    ],
-    "easypet.com": [
-        ".kadence-conversion-inner",
-        "div.kt-inside-inner-col > div.wp-block-kadence-rowlayout"
     ],
     "eater.com": [
         "[data-concert=\"desktop_leaderboard_variable\"]",
@@ -8978,6 +8954,9 @@
         ".h-\\[260px\\]",
         ".header-banner"
     ],
+    "freenote.biz": [
+        "a > img[src^=\"https://i.postimg.cc/\"]"
+    ],
     "freeonlineapps.net": [
         ".sp"
     ],
@@ -9025,6 +9004,9 @@
         "#qk1",
         "#qk2",
         "#qk5"
+    ],
+    "freetv.studio": [
+        ".items-center.flex-col:has(> div > [rel~=\"sponsored\"])"
     ],
     "freewebarcade.com": [
         ".pnum",
@@ -9456,6 +9438,10 @@
     "gamescensor.com": [
         "#HTML2",
         "#HTML6"
+    ],
+    "gamesdb.launchbox-app.com": [
+        "#gamesdb-game-overview",
+        ".nitro-ad-placement"
     ],
     "gamesfree.com": [
         "#banner-top1",
@@ -10331,7 +10317,7 @@
     "greekreporter.com": [
         ".code-block",
         ".tdi_18",
-        "center > p > [href]"
+        ".widget_media_image"
     ],
     "greencarreports.com": [
         ".adv-spacer"
@@ -11900,9 +11886,6 @@
     "inherentlyfunny.com": [
         ".break"
     ],
-    "inkbotdesign.com": [
-        "img[decoding=\"async\"]"
-    ],
     "inlandvalleynews.com": [
         ".widget_goodlayers-1-1-banner-widget"
     ],
@@ -12022,7 +12005,8 @@
     "interestingengineering.com": [
         ".Ad_adContainer__XNCwI",
         ".Ad_ad__hm0Ut",
-        ".t-h-\\[280px\\]"
+        ".t-h-\\[280px\\]",
+        ".z7MLOa_adContainer"
     ],
     "interfax.com.ua": [
         ".ad"
@@ -14874,6 +14858,9 @@
     "meyka.com": [
         ".etoro-ad-scroll"
     ],
+    "mezha.ua": [
+        ".nts-ad"
+    ],
     "mg.co.za": [
         "#partner-content",
         "article:has(.sponsored-single)"
@@ -15747,6 +15734,9 @@
         ".ad",
         ".box-sponsored"
     ],
+    "mybrowseraddon.com": [
+        ".section-a"
+    ],
     "mycariboonow.com": [
         ".code-block"
     ],
@@ -15762,9 +15752,11 @@
         ".rbancont"
     ],
     "mydramalist.com": [
+        "#mdl-game-widget",
         ".ad-removal-info",
         ".app-body > div:has(> div[class*=\"is-desktop-ads-\"])",
         ".app-body > div[class]:has(> div[class] > .htlad-header_top)",
+        ".xrqz_right_2652",
         "[style=\"min-height: 600px;\"]",
         "div[class*=\"is-desktop-ads-\"]",
         "div[class^=\"htlad-film_box_\"]",
@@ -18481,6 +18473,9 @@
     "pornicom.com": [
         ".advertising"
     ],
+    "pornpassword.xyz": [
+        "a > img[src^=\"https://i.postimg.cc/\"]"
+    ],
     "portageonline.com": [
         ".inline-billboard"
     ],
@@ -18651,9 +18646,6 @@
     "pricecharting.com": [
         ".pw-leaderboard"
     ],
-    "pricehistoryapp.com": [
-        "center[class^=\"min-h-\"]"
-    ],
     "priceline.com": [
         "[class*=\"ListingCardWrapper\"]:has([class*=\"PromoText\"])",
         "div[data-testid=\"HTL_NEW_LISTING_CARD_RESP\"]:has(a[aria-label*=\" Promoted\"])",
@@ -18808,6 +18800,9 @@
     ],
     "proremodeler.com": [
         ".ad"
+    ],
+    "pros.lol": [
+        ".h-\\[250px\\]"
     ],
     "prosettings.net": [
         ".pro-placement"
@@ -26941,9 +26936,6 @@
     "weatherboy.com": [
         "#custom_html-6"
     ],
-    "weatherbug.com": [
-        "display-ad-widget"
-    ],
     "weatherin.org": [
         ".banner-desktop-full-width",
         ".banner-mobile"
@@ -27517,9 +27509,6 @@
     "windsorstar.com": [
         ".ad"
     ],
-    "wings.io": [
-        "div > [href=\"https://mechazilla.io\"]"
-    ],
     "winnipegfreepress.com": [
         ".ad"
     ],
@@ -27814,6 +27803,9 @@
         "div[class=\"uitk-spacing uitk-spacing-margin-blockstart-three\"]:has(a[href*=\"&trackingData\"])",
         "div[class=\"uitk-spacing uitk-spacing-margin-blockstart-three\"]:has(a[href^=\"https://adclick.g.doubleclick.net/pcs/click?\"])",
         "div[class=\"uitk-spacing uitk-spacing-margin-blockstart-three\"]:has(a[href^=\"https://pagead2.googlesyndication.com/\"])"
+    ],
+    "wowcalc.net": [
+        ".ad-slot:not([data-ad-position$=\"-sidebar\"])"
     ],
     "wowcher.co.uk": [
         ".two-by-two-deal:has(a[href*=\"src=sponsored_search_\"])"
