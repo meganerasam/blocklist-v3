@@ -5995,6 +5995,7 @@
         ".advertisement"
     ],
     "controllerstech.com": [
+        ".code-block:has(> [id^=\"rotator\"])",
         "a[rel*=\"sponsored\"]"
     ],
     "convars.com": [
@@ -14327,6 +14328,7 @@
         "#top_banner",
         ".ad_300x250",
         ".addressed_cls",
+        "[data-exs-config]",
         ".reg-block"
     ],
     "indysmix.com": [
