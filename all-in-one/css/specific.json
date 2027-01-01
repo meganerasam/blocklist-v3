@@ -3095,7 +3095,9 @@
     "bing.com": [
         "#b_wt_adepd",
         "#bepfo.popup[style^=\"visibility: visible\"]",
+        ".ad_cvr",
         ".ad_sc",
+        ".ad_scpa",
         ".adsMvCarousel",
         ".b_ad",
         ".b_adBottom",
@@ -10550,6 +10552,10 @@
     ],
     "fornovn.fo": [
         ".scroll-btn[style]"
+    ],
+    "forth.news": [
+        ".ad",
+        ".adInFeed"
     ],
     "fortinos.ca": [
         ".block-wrapper:has(.element-header__sponsoredLabel)"
@@ -31429,6 +31435,7 @@
         "div[data-testid=\"placementTracking\"]:has(div[data-testid$=\"-impression-pixel\"])",
         "div[data-testid=\"trend\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
         "div[role=\"article\"]:has([id$=\"-promoted\"])",
+        "li[data-index]:has(a[target=\"_blank\"][rel][href*=\"twclid=\"])",
         ".r-nsbfu8.r-dnmrzs.css-175oi2r",
         "article[data-testid=\"tweet\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
         "aside[role=\"complementary\"]:has(> a[href=\"/i/premium_sign_up\"])",
@@ -34255,6 +34262,7 @@
         "div[data-testid=\"placementTracking\"]:has(div[data-testid$=\"-impression-pixel\"])",
         "div[data-testid=\"trend\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
         "div[role=\"article\"]:has([id$=\"-promoted\"])",
+        "li[data-index]:has(a[target=\"_blank\"][rel][href*=\"twclid=\"])",
         ".r-nsbfu8.r-dnmrzs.css-175oi2r",
         "article[data-testid=\"tweet\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
         "aside[role=\"complementary\"]:has(> a[href=\"/i/premium_sign_up\"])",
