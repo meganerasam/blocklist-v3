@@ -2324,6 +2324,11 @@
     "flightrising.com": [
         ".skybanner"
     ],
+    "floodlightnews.org": [
+        ".fl-cta",
+        ".fy-bar",
+        ".fy-pop"
+    ],
     "flyfisherman.com": [
         ".has-promo"
     ],
@@ -7437,6 +7442,7 @@
         ".crates-banner"
     ],
     "whowhatwhy.org": [
+        "#wtg-si",
         ".ads",
         "[href=\"https://whowhatwhy.org/donate/\"]"
     ],
